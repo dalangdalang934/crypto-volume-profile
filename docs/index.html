@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>crypto-volume-profile — VPVR, POC, Value Area &amp; Chip Distribution in JS</title>
+  <meta name="description" content="Zero-dependency JavaScript library for OHLCV Volume Profile (VPVR), Point of Control (POC), 70% Value Area (VAH/VAL), and decayed cost-basis chip distribution.">
+  <style>
+    :root { --bg: #faf7f1; --sheet: #fff; --ink: #002147; --text: #28323f; --muted: #626a77; --line: #e5ded0; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { max-width: 48rem; margin: 0 auto; padding: 3rem 1.5rem 4rem; }
+    h1, h2 { color: var(--ink); line-height: 1.3; }
+    h1 { margin: 0 0 .75rem; font-size: 2rem; }
+    h2 { margin: 2.25rem 0 .75rem; font-size: 1.35rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+    pre { background: var(--sheet); border: 1px solid var(--line); border-radius: 6px; padding: 1rem 1.25rem; overflow-x: auto; font-size: .9rem; line-height: 1.55; }
+    a { color: var(--ink); text-decoration: underline; text-underline-offset: .22em; }
+    .meta { color: var(--muted); margin: 0 0 1.5rem; }
+    .links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; padding: 1rem 1.25rem; background: var(--sheet); border: 1px solid var(--line); border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>crypto-volume-profile</h1>
+    <p class="meta">Zero-dependency JavaScript (ESM) library for OHLCV Volume Profile (VPVR), Point of Control (POC), 70% Value Area (VAH/VAL), and turnover-decayed Cost-Basis Chip Distribution (筹码分布).</p>
+    <div class="links">
+      <a href="https://github.com/dalangdalang934/crypto-volume-profile">GitHub Repository</a>
+      <a href="https://holdwins.com/chip-distribution/">Live Interactive Chip Distribution Chart</a>
+      <a href="https://holdwins.com/en/kline/">Kline Trainer (EN)</a>
+      <a href="https://holdwins.com/guides/how-to-read-kline/">K 线与筹码分布指南</a>
+    </div>
+    <h2>Triangular Intrabar Density &amp; Turnover Decay</h2>
+    <p>Spreads each candlestick’s volume over <code>[low, high]</code> peaking at typical price <code>(H + L + C) / 3</code>. Supports both cumulative Volume Profile and decayed Chip Distribution, outputting <code>pocPrice</code>, <code>valPrice</code>, <code>vahPrice</code>, and <code>profitRatio</code>.</p>
+    <pre><code>import { computeDistribution } from 'crypto-volume-profile';
+const result = computeDistribution(bars, { mode: 'chips', bins: 120, turnoverBars: 30 });</code></pre>
+    <h2>Related Live Tools</h2>
+    <ul>
+      <li><a href="https://holdwins.com/chip-distribution/">币圈筹码分布与成交密集区可视化 (Live Chart)</a></li>
+      <li><a href="https://holdwins.com/kline/">K 线盘感训练器</a> · <a href="https://holdwins.com/en/kline/">Historical Kline Trainer</a></li>
+      <li><a href="https://holdwins.com/en/market-intel/">Futures Open Interest &amp; Funding Monitor</a> · <a href="https://holdwins.com/en/guides/open-interest-price/">Open Interest &amp; Price Guide</a></li>
+      <li><a href="https://holdwins.com/en/hyperliquid-tracker/">Hyperliquid Whale Position Tracker</a></li>
+    </ul>
+    <p class="meta">MIT License · Maintained by <a href="https://holdwins.com/">HoldWins</a></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "crypto-volume-profile",
+  "version": "1.0.0",
+  "description": "Zero-dependency JavaScript library for OHLCV Volume Profile (VPVR), Point of Control (POC), 70% Value Area (VAH/VAL), and decayed cost-basis chip distribution.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": { ".": "./src/index.mjs" },
+  "keywords": ["volume-profile", "vpvr", "poc", "value-area", "chip-distribution", "candlesticks", "crypto", "trading"],
+  "homepage": "https://holdwins.com/chip-distribution/",
+  "repository": { "type": "git", "url": "https://github.com/dalangdalang934/crypto-volume-profile.git" },
+  "author": "HoldWins (https://holdwins.com)",
+  "license": "MIT",
+  "engines": { "node": ">=18.0.0" }
+}
