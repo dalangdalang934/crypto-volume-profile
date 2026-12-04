@@ -1,10 +1,26 @@
 # crypto-volume-profile
 
-Zero-dependency JavaScript (ESM) library to compute **Volume Profile (VPVR)**, **Point of Control (POC)**, **70% Value Area (`VAH` / `VAL`)**, and **turnover-decayed Cost-Basis Chip Distribution (筹码分布)** directly from standard OHLCV candlestick arrays.
+Zero-dependency **Python** & **JavaScript (ESM)** library to compute **Volume Profile (VPVR)**, **Point of Control (POC)**, **70% Value Area (`VAH` / `VAL`)**, and **turnover-decayed Cost-Basis Chip Distribution (筹码分布)** directly from standard OHLCV candlestick arrays.
 
-- **Live Interactive Tool**: [Crypto Chip Distribution & Volume Profile (`holdwins.com/chip-distribution/`)](https://holdwins.com/chip-distribution/)
+- **Live Interactive Tool (English)**: [Crypto Volume Profile & Cost Distribution (`holdwins.com/en/chip-distribution/`)](https://holdwins.com/en/chip-distribution/)
+- **在线筹码分布图表（中文）**: [币圈筹码分布 (`holdwins.com/chip-distribution/`)](https://holdwins.com/chip-distribution/)
 - **Candlestick Practice**: [Kline Trainer (EN)](https://holdwins.com/en/kline/) · [K 线盘感训练器](https://holdwins.com/kline/)
 - **Reading Guide**: [K 线图与成交密集区怎么看](https://holdwins.com/guides/how-to-read-kline/)
+
+---
+
+## Python Installation & Quick Start
+
+```bash
+pip install crypto-volume-profile
+```
+
+```python
+from crypto_volume_profile import compute_distribution
+
+res = compute_distribution(bars, mode="profile", bins=120)
+print(res.poc, res.val, res.vah)
+```
 
 ---
 
