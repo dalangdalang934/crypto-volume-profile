@@ -60,3 +60,20 @@ console.log({
 ## License
 
 MIT © [HoldWins](https://holdwins.com)
+
+---
+
+## Go Module Installation (`pkg.go.dev`)
+
+```bash
+go get github.com/dalangdalang934/crypto-volume-profile@latest
+```
+
+```go
+import "volumeprofile" // github.com/dalangdalang934/crypto-volume-profile
+
+prof := volumeprofile.Compute(bars, volumeprofile.Options{Mode: "chips", Bins: 120, ValueAreaRatio: 0.70})
+```
+
+- **Go Module (`pkg.go.dev`)**: [https://pkg.go.dev/github.com/dalangdalang934/crypto-volume-profile](https://pkg.go.dev/github.com/dalangdalang934/crypto-volume-profile)
+- **Live Market Positioning**: [Futures Open Interest & Funding Monitor](https://holdwins.com/en/market-intel/) · [合约持仓异动监测](https://holdwins.com/market-intel/)

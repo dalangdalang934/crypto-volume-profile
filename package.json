@@ -1,6 +1,6 @@
 {
   "name": "crypto-volume-profile",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Zero-dependency JavaScript library for OHLCV Volume Profile (VPVR), Point of Control (POC), 70% Value Area (VAH/VAL), and decayed cost-basis chip distribution.",
   "type": "module",
   "main": "./src/index.mjs",

@@ -1,6 +1,6 @@
 [project]
 name = "crypto-volume-profile"
-version = "1.0.0"
+version = "1.1.0"
 description = "Zero-dependency Volume Profile (VPVR) and turnover-decayed cost-basis chip distribution calculator over OHLCV candles (POC, 70% Value Area VAH/VAL, profit ratio)."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -30,6 +30,7 @@ classifiers = [
 ]
 
 [project.urls]
+"Go Reference (pkg.go.dev)" = "https://pkg.go.dev/github.com/dalangdalang934/crypto-volume-profile"
 Homepage = "https://holdwins.com/en/chip-distribution/"
 "Live Volume Profile Chart (EN)" = "https://holdwins.com/en/chip-distribution/"
 "币圈筹码分布在线图表 (中文)" = "https://holdwins.com/chip-distribution/"
