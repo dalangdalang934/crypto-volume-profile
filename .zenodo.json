@@ -1,0 +1,41 @@
+{
+  "title": "crypto-volume-profile v1.1.1: OHLCV Volume Profile (POC / VAH / VAL), Cost-Basis Chips & Bitcoin ahr999 Valuation",
+  "upload_type": "software",
+  "description": "<p>Deterministic zero-dependency algorithm for computing OHLCV Volume Profile Visible Range (VPVR), Point of Control (POC), 70% Value Area High/Low (VAH/VAL), turnover-decayed cost-basis chip distribution, and Bitcoin 200-day geometric DCA / power-law valuation metrics.</p><p><strong>Live Interactive Market Dashboards:</strong></p><ul><li><a href=\"https://holdwins.com/en/chip-distribution/\">Live Crypto Volume Profile &amp; Cost-Basis Chip Distribution (EN)</a> · <a href=\"https://holdwins.com/chip-distribution/\">币圈筹码分布图</a></li><li><a href=\"https://holdwins.com/en/ahr999/\">Live Bitcoin ahr999 Hoarding &amp; Top-Escape 300D Chart (EN)</a> · <a href=\"https://holdwins.com/ahr999/\">ahr999 比特币囤币指数</a> · <a href=\"https://holdwins.com/zh-tw/ahr999/\">繁中 ahr999</a></li><li><a href=\"https://holdwins.com/ja/ahr999/\">ビットコイン ahr999 底値指標 (JA)</a> · <a href=\"https://holdwins.com/ko/ahr999/\">비트코인 ahr999 적립 지수 (KO)</a> · <a href=\"https://holdwins.com/ru/ahr999/\">Индекс BTC ahr999 (RU)</a></li></ul>",
+  "creators": [
+    {
+      "name": "HoldWins Quant Engineering"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "volume profile",
+    "market microstructure",
+    "bitcoin ahr999",
+    "VPVR",
+    "point of control",
+    "quantitative trading"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://holdwins.com/en/chip-distribution/",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://holdwins.com/en/ahr999/",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://holdwins.com/ahr999/",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://holdwins.com/zh-tw/ahr999/",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://www.npmjs.com/package/crypto-volume-profile",
+      "relation": "isSupplementTo"
+    }
+  ]
+}
