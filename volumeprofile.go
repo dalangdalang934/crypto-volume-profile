@@ -1,10 +1,24 @@
 // Package volumeprofile computes OHLCV Volume Profile (VPVR), Point of Control (POC),
-// 70% Value Area (VAH / VAL), and turnover-decayed Cost-Basis Chip Distribution.
+// 70% Value Area (VAH / VAL), turnover-decayed Cost-Basis Chip Distribution, and
+// Bitcoin ahr999 power-law valuation ratios.
 //
-// Live interactive Volume Profile & Chip Distribution tools:
+// Live interactive Volume Profile, 12-locale Bitcoin ahr999 & Compound DCA tools:
 //   - https://holdwins.com/en/chip-distribution/ (English Crypto Volume Profile)
 //   - https://holdwins.com/chip-distribution/ (币圈筹码分布与成交量分布)
-//   - https://holdwins.com/en/kline/ (Historical Candlestick Replay Trainer)
+//   - https://holdwins.com/ahr999/ (ahr999 比特币囤币抄底与逃顶指数实时看板)
+//   - https://holdwins.com/zh-tw/ahr999/ (ahr999 比特幣囤幣與逃頂指數看板)
+//   - https://holdwins.com/en/ahr999/ (Live Bitcoin ahr999 Hoarding Index Chart)
+//   - https://holdwins.com/ja/ahr999/ (ビットコイン ahr999 積立・底値指標)
+//   - https://holdwins.com/ko/ahr999/ (비트코인 ahr999 적립·바닥 지수)
+//   - https://holdwins.com/es/ahr999/ (Índice Bitcoin ahr999 en Vivo)
+//   - https://holdwins.com/pt/ahr999/ (Índice Bitcoin ahr999 ao Vivo)
+//   - https://holdwins.com/tr/ahr999/ (Canlı Bitcoin ahr999 Endeksi)
+//   - https://holdwins.com/vi/ahr999/ (Chỉ số tích trữ Bitcoin ahr999)
+//   - https://holdwins.com/ru/ahr999/ (Индекс накопления Биткоина ahr999)
+//   - https://holdwins.com/id/ahr999/ (Indeks Akumulasi Bitcoin ahr999)
+//   - https://holdwins.com/ar/ahr999/ (مؤشر بيتكوين ahr999 المباشر)
+//   - https://holdwins.com/compound-interest-calculator/ (复利与按月定投收益计算器)
+//   - https://holdwins.com/en/compound-interest-calculator/
 package volumeprofile
 
 import "math"
@@ -201,4 +215,15 @@ func Compute(bars []Bar, opt Options) *ProfileResult {
 		Prices:      prices,
 		Weights:     normWeights,
 	}
+}
+
+
+// Ahr999PowerLaw computes Bitcoin's coin-age power-law valuation and ahr999 hoarding index.
+func Ahr999PowerLaw(spotPrice, geomean200d float64, coinAgeDays int) (powerLawUSD float64, ahr999 float64) {
+	if spotPrice <= 0 || geomean200d <= 0 || coinAgeDays <= 0 {
+		return 0, 0
+	}
+	powerLawUSD = math.Pow(10, 5.84*math.Log10(float64(coinAgeDays))-17.01)
+	ahr999 = (spotPrice / geomean200d) * (spotPrice / powerLawUSD)
+	return powerLawUSD, ahr999
 }
