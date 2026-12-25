@@ -3,6 +3,8 @@
 // Bitcoin ahr999 power-law valuation ratios.
 //
 // Live interactive Volume Profile, 12-locale Bitcoin ahr999 & Compound DCA tools:
+//   - https://holdwins.com/crypto-price/ (比特币价格：1 BTC 到 USD 美元与人民币实时换算)
+//   - https://holdwins.com/crypto-price/eth/ (以太坊价格：1 ETH 到 USD 美元与人民币实时换算)
 //   - https://holdwins.com/en/chip-distribution/ (English Crypto Volume Profile)
 //   - https://holdwins.com/chip-distribution/ (币圈筹码分布与成交量分布)
 //   - https://holdwins.com/ahr999/ (ahr999 比特币囤币抄底与逃顶指数实时看板)
